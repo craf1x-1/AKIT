@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спеціальність АКІТ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спеціальність АКІТ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="header-left">
+                <a href="#about" class="logo nav-link"><span class="logo-text">АКІТ</span></a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link active-link">Про спеціальність</a></li>
+                    <li><a href="#labs" class="nav-link">Лабораторії</a></li>
+                    <li><a href="#projects" class="nav-link">Студентські проєкти</a></li>
+                    <li><a href="#admission" class="nav-link">Вступ</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <a href="#contacts" class="btn-primary nav-link">Контакти</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="page-section active-section">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1>Автоматизація та комп'ютерно-інтегровані технології</h1>
+                    <p class="hero-subtitle">АКІТ — це спеціальність майбутнього, де код оживляє метал. Ми вчимося створювати розумні системи, програмувати мікроконтролери та керувати складними процесами.</p>
+                    <div class="features-grid">
+                        <div class="feature-item"><span class="feature-icon">🤖</span><h3>Робототехніка</h3><p>Проєктування систем на базі Arduino та контролерів.</p></div>
+                        <div class="feature-item"><span class="feature-icon">💻</span><h3>IT-розробка</h3><p>Python, C++ та сучасні інтерфейси (SCADA, Web).</p></div>
+                        <div class="feature-item"><span class="feature-icon">⚡</span><h3>Інновації</h3><p>Практичний підхід з перших днів та реальні проєкти.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="labs" class="page-section">
+            <div class="content-container"><h2 class="section-title">Наші Лабораторії</h2><p class="text-center">Сучасне обладнання для вивчення електроніки та систем керування.</p></div>
+        </section>
+
+        <section id="projects" class="page-section">
+            <div class="content-container">
+                <h2 class="section-title">Наші розробки</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-img" style="background: linear-gradient(45deg, #1a2a6c, #b21f1f);"></div>
+                        <div class="project-info"><h3>Voice Assistant "Darwin"</h3><p>Мультифункціональний помічник на Python для абітурієнтів АКІТ.</p><span class="tag">Python</span><span class="tag">AI</span></div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img" style="background: linear-gradient(45deg, #11998e, #38ef7d);"></div>
+                        <div class="project-info"><h3>Симуляція SCADA</h3><p>Візуалізація техпроцесів: система контролю рівня рідини.</p><span class="tag">Control Systems</span><span class="tag">HMI</span></div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img" style="background: linear-gradient(45deg, #ff9966, #ff5e62);"></div>
+                        <div class="project-info"><h3>Smart Traffic Light</h3><p>Фізична модель дорожнього регулювання на базі Arduino Uno.</p><span class="tag">Electronics</span><span class="tag">C++</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="admission" class="page-section">
+            <div class="content-container">
+                <h2 class="section-title">Вступна кампанія</h2>
+                <div class="admission-info">
+                    <h3>Приєднуйся до команди АКІТ!</h3>
+                    <p>Для вступу складання <strong>НМТ не є обов'язковим</strong>. Ми шукаємо талановитих студентів!</p>
+                    <a href="https://kpk.if.ua/" target="_blank" class="btn-college">Офіційний сайт коледжу</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="page-section">
+            <div class="content-container">
+                <h2 class="section-title">Зв'язатися з нами</h2>
+                <div class="contact-card">
+                    <h3>Маєте запитання?</h3>
+                    <p>Ми завжди на зв'язку і готові допомогти вам з інформацією про вступ, навчання та студентське життя на спеціальності АКІТ.</p>
+                    <div class="contact-actions">
+                        <a href="https://kpk.if.ua/contact-form/" target="_blank" class="btn-contact-form"><span>📝</span> Заповнити форму зв'язку</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const allLinks = document.querySelectorAll('.nav-link');
+        const allSections = document.querySelectorAll('.page-section');
+
+        allLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (!targetId || !targetId.startsWith('#')) return;
+                
+                e.preventDefault();
+                const targetSection = document.querySelector(targetId);
+                if (!targetSection) return;
+
+                allSections.forEach(s => s.classList.remove('active-section'));
+                targetSection.classList.add('active-section');
+                allLinks.forEach(l => l.classList.remove('active-link'));
+
+                if (!this.classList.contains('btn-primary') && !this.classList.contains('logo')) {
+                    this.classList.add('active-link');
+                } else if (this.classList.contains('logo')) {
+                    document.querySelector('.nav-menu a[href="#about"]').classList.add('active-link');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

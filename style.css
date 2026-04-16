@@ -1,0 +1,90 @@
+/* ================= БАЗОВІ НАЛАШТУВАННЯ ================= */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #0f0f0f; color: #ffffff; overflow-x: hidden; }
+.text-center { text-align: center; color: #b0b0b0; font-size: 1.1rem; }
+
+/* ================= ХЕДЕР ================= */
+.main-header { background-color: #1a1a1a; padding: 15px 0; border-bottom: 1px solid #333; position: sticky; top: 0; z-index: 1000;}
+.header-container { width: 100%; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+.header-left, .header-right { flex: 1; display: flex; }
+.header-left { justify-content: flex-start; }
+.header-right { justify-content: flex-end; }
+
+.logo { text-decoration: none; }
+.logo-text { font-size: 24px; font-weight: 700; letter-spacing: 2px; color: #00a8ff; }
+
+.nav-menu ul { list-style: none; display: flex; gap: 30px; }
+.nav-menu a { text-decoration: none; color: #e0e0e0; font-size: 16px; font-weight: 500; transition: 0.3s; }
+
+.btn-primary { background-color: #00a8ff; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: 600; transition: 0.3s; }
+
+/* ================= SPA ЛОГІКА ================= */
+.page-section { display: none; animation: fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.page-section.active-section { display: block; }
+.nav-link.active-link { color: #00a8ff; font-weight: bold; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ================= ГЕРОЙ-СЕКЦІЯ (ПРО СПЕЦІАЛЬНІСТЬ) ================= */
+.hero-section { min-height: calc(100vh - 70px); background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%); display: flex; justify-content: center; align-items: center; text-align: center; padding: 60px 20px; }
+.hero-content { max-width: 1000px; }
+.hero-content h1 { 
+    font-size: 3.5rem; margin-bottom: 20px; 
+    background: linear-gradient(90deg, #fff, #00a8ff); 
+    -webkit-background-clip: text; background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+}
+.hero-subtitle { font-size: 1.2rem; color: #b0b0b0; margin-bottom: 50px; line-height: 1.6; }
+
+.features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+.feature-item { background: rgba(255, 255, 255, 0.03); padding: 30px; border-radius: 15px; border: 1px solid rgba(255, 255, 255, 0.1); transition: 0.3s; }
+.feature-icon { font-size: 2.5rem; margin-bottom: 15px; display: block; }
+.feature-item h3 { color: #00a8ff; margin-bottom: 10px; }
+.feature-item p { color: #cccccc; font-size: 0.95rem; line-height: 1.5; }
+
+/* ================= КОНТЕЙНЕРИ ================= */
+.content-container { max-width: 1200px; margin: 0 auto; padding: 80px 20px; }
+.section-title { font-size: 2.5rem; text-align: center; margin-bottom: 50px; }
+
+/* ================= ПРОЄКТИ ================= */
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.project-card { background: #1a1a1a; border-radius: 12px; overflow: hidden; border: 1px solid #333; transition: 0.3s; }
+.project-img { height: 200px; width: 100%; }
+.project-info { padding: 25px; }
+.project-info h3 { color: #ffffff; margin-bottom: 10px; font-size: 1.4rem; }
+.project-info p { color: #aaa; font-size: 0.95rem; margin-bottom: 20px; line-height: 1.5; }
+.tag { display: inline-block; background: rgba(0, 168, 255, 0.1); color: #00a8ff; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; margin-right: 8px; }
+
+/* ================= ВСТУП ================= */
+.admission-info { background: rgba(0, 168, 255, 0.05); border: 1px solid #00a8ff; padding: 50px 40px; border-radius: 20px; text-align: center; max-width: 800px; margin: 0 auto; }
+.admission-info h3 { font-size: 2rem; margin-bottom: 20px; color: #fff; }
+.admission-info p { font-size: 1.1rem; color: #ccc; line-height: 1.6; margin-bottom: 30px; }
+.btn-college { display: inline-block; background-color: transparent; color: #00a8ff; border: 2px solid #00a8ff; padding: 15px 35px; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 1.1rem; transition: 0.3s; }
+
+/* ================= КОНТАКТИ ================= */
+.contact-card { background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.1); padding: 50px 40px; border-radius: 20px; text-align: center; max-width: 800px; margin: 0 auto; }
+.contact-card h3 { font-size: 2rem; color: #fff; margin-bottom: 20px; }
+.contact-card p { font-size: 1.1rem; color: #ccc; line-height: 1.6; margin-bottom: 40px; }
+.btn-contact-form { display: inline-block; background: linear-gradient(90deg, #00a8ff, #0082c8); color: #ffffff; padding: 15px 40px; text-decoration: none; border-radius: 8px; font-weight: 700; font-size: 1.2rem; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.btn-contact-form span { margin-right: 10px; }
+
+/* ================= ЕФЕКТИ НАВЕДЕННЯ ТІЛЬКИ ДЛЯ ПК ================= */
+@media (hover: hover) {
+    .nav-menu a:hover { color: #00a8ff; }
+    .btn-primary:hover { background-color: #0082c8; }
+    .feature-item:hover { transform: translateY(-5px); border-color: #00a8ff; background: rgba(0, 168, 255, 0.05); }
+    .project-card:hover { transform: translateY(-10px); border-color: #00a8ff; }
+    .btn-college:hover { background-color: #00a8ff; color: #ffffff; box-shadow: 0 0 20px rgba(0, 168, 255, 0.4); }
+    .btn-contact-form:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0, 168, 255, 0.3); }
+}
+
+/* ================= АДАПТИВНІСТЬ ДЛЯ ТЕЛЕФОНІВ ================= */
+@media (max-width: 768px) {
+    .header-container { flex-direction: column; gap: 15px; padding: 15px; }
+    .nav-menu ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
+    .header-left, .header-right { flex: unset; justify-content: center; }
+    .hero-content h1 { font-size: 2.2rem; }
+    .hero-subtitle { font-size: 1rem; margin-bottom: 30px; }
+    .content-container { padding: 40px 15px; }
+    .section-title { font-size: 2rem; margin-bottom: 30px; }
+    .admission-info, .contact-card { padding: 30px 20px; }
+}
